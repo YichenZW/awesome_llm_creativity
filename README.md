@@ -73,6 +73,12 @@ The taxonomy organizes creativity evaluation along **Task** and **Metric** dimen
 
 ### Hybrid Approaches and Others
 
+* **CreativeInstruct: Scalably Teaching LLMs to Balance Quality, Creativity, and Diversity** [[paper](https://arxiv.org/abs/2608.07460)] 2026-08
+      Ananya Sahu, Mohit Bansal, Elias Stengel-Eskin.
+
+* **BILLY: Steering Large Language Models via Merging Persona Vectors for Creative Generation** [[paper](https://arxiv.org/abs/2510.10157)] 2025-10
+      Tsung-Min Pai, Jui-I Wang, Li-Chun Lu, Shao-Hua Sun, Hung-Yi Lee, Kai-Wei Chang.
+
 * **BILLY: Steering Large Language Models via Merging Persona Vectors for Creative Generation** [[paper](https://arxiv.org/abs/2510.10157)] 2025-10  
       Tsung-Min Pai, Jui-I Wang, Li-Chun Lu, Shao-Hua Sun, Hung-Yi Lee, Kai-Wei Chang.
 
