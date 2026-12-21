@@ -50,6 +50,7 @@ The taxonomy organizes creativity evaluation along **Task** and **Metric** dimen
       Vaishnavh Nagarajan, Chen Henry Wu, Charles Ding, Aditi Raghunathan. **ICML 2025**.
 
 * **Turning Up the Heat: Min-p Sampling for Creative and Coherent LLM Outputs** [[paper](https://arxiv.org/abs/2407.01082)] 2024-07  
+* **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
       Minh Nhat Nguyen, Andrew Baker, Clement Neo, Allen Roush, Andreas Kirsch, Ravid Shwartz-Ziv. **ICLR 2025**.
 
 ### Reinforcement Learning
